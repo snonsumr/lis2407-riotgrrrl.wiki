@@ -1,1 +1,1 @@
-[custom schema .xsd file]( lis2407-riotgrrrl/riotgrrrl.xsd )
+[custom schema .xsd file]( https://github.com/snonsumr/lis2407-riotgrrrl/blob/master/riotgrrrl.xsd )
