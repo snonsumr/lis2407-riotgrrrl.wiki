@@ -1,1 +1,1 @@
-Insert table
+[Link to Application Profile spreadsheet (.xlsx)](https://github.com/snonsumr/lis2407-riotgrrrl/blob/master/application_profile.xlsx)
