@@ -1,4 +1,4 @@
-[Introduction and Collection Overview](https://github.com/snonsumr/lis2407-riotgrrrl/wiki/Introduction)
+[Introduction and Collection Overview](https://github.com/snonsumr/lis2407-riotgrrrl/wiki/home)
 
 [Technical Requirements (Schemata, Vocabularies, Searching)](https://github.com/snonsumr/lis2407-riotgrrrl/wiki/Technical-Requirements)
 
